@@ -35,71 +35,74 @@
   "workExperience": [
     {
       "title": "Fullstack Engineer",
+      "company": "Times of India",
+      "location": "New Delhi, India",
+      "duration": "June 2026 – Present",
+      "description": "Built a data warehouse aggregating 10M+ rows across 7 databases for analytics, cutting business-data analysis turnaround from 2 days to a few minutes with an ETL pipeline. Reduced PEAR analytics query latency from 2,000ms to under 50ms through query optimization. Built AI-powered layout automation, reducing editorial work from 1 hour to 5 seconds."
+    },
+    {
+      "title": "Fullstack Engineer",
       "company": "Cybership",
       "location": "Kansas City, US (remote)",
-      "duration": "Feb 2025 – Present",
-      "description": "At Cybership, I built a role-based permission system with server-side handler logic and dynamic UI access controls. I automated semantic release pipelines with Redis-powered webhooks and introduced a global HS code inventory search tool. I also improved frontend performance with smarter skeletons and pagination, while adding markdown-based in-app docs to cut support overhead."
+      "duration": "Feb 2025 – June 2026",
+      "description": "Built full-stack inventory and fulfillment systems in TypeScript for 100K+ daily orders, and scalable REST APIs supporting 200+ business workflows. Integrated TikTok Shop and WooCommerce to automate order, catalog, and fulfillment flows. Reduced critical query latency from 2,000ms to under 50ms via Redis caching and indexing, and managed CI/CD, Docker, GitHub Actions, and Grafana for production deployments and monitoring."
+    },
+    {
+      "title": "Fullstack Developer (Part time)",
+      "company": "MakeDoLabs",
+      "location": "Munich, Germany (remote)",
+      "duration": "Sept 2025 – Jun 2026",
+      "description": "Built an e-sports product using React.js, TypeScript, Node.js, and Firebase. Reduced planning time from 48 hours to 2 minutes through workflow automation, and developed real-time operational workflows for live event coordination and data synchronization. Automated match analytics using OCR processing pipelines, eliminating 4+ hours of manual effort per event."
     },
     {
       "title": "Software Engineer Intern",
-      "company": "Gudswap",
+      "company": "GudSwap",
       "location": "Bengaluru, India (remote)",
       "duration": "Sept 2024 – Dec 2024",
-      "description": "An Inventory based startup where I built PWA for there B to C clients, that has 1000+ daily foot-falls. Built a admin management software for the B to B clients to handle the orders and making CRUD operations, manages about 200+ pickup orders a weeka. Designed and implemented a relational schema and database with 6 tables. Utilized an S3 bucket for storing 34+ client assets and set up an EC2 postgres instance for schema table creation."
-    },
-    {
-      "title": "Full Stack Developer Intern",
-      "company": "Eventory",
-      "location": "Remote",
-      "duration": "May 2024 – July 2024",
-      "description": "Developed 27 backend schema tables and frontend components, improving workflow efficiency by 50% and increasing user session duration by 30%. Led AWS S3 migration and codebase modernization efforts, reducing load times and enhancing security while maintaining CI/CD best practices. Collaborated with a team of 5 to implement CI/CD workflows, including PR previews and code quality checks, with 71 commits and 15 PRs merged over two months."
-    },
-    {
-      "title": "Full Stack Intern",
-      "company": "Alpha Humans (NGO)",
-      "location": "Remote",
-      "duration": "March 2024 – July 2024",
-      "description": "Contributed to a non-profit initiative aimed at solving blood shortages in India by developing a web platform using React.js and Node.js. Created user authentication systems and integrated backend APIs for seamless communication between blood donors and recipients. Helped establish a more efficient blood donation process ensuring timely assistance to those in need."
+      "description": "Built a full-stack commerce platform using React, TypeScript, PostgreSQL, and AWS. Developed reusable UI components and integrated backend APIs for product management workflows, and implemented AWS Amplify CI/CD pipelines, improving release efficiency by 70%."
     }
   ],
   "skills": {
-    "Languages": "C++, TypeScript, JavaScript, Golang, Python",
-    "Frameworks": "React.js, Next.js, Node.js, Express.js, FastAPI",
-    "Libraries": "Tanstack Query, Tanstack Tables, Zod, tRPC, AWS SDK",
-    "Databases": "PostgreSQL, MongoDB, Firestore, Prisma, Drizzle",
-    "Cloud & DevOps": "AWS, GCP, Docker, Redis, Ngrok, Firebase",
-    "Foundations": "OAuth, Webhooks, REST APIs, WebSockets, CI/CD, Turborepo, Serverless, SOLID"
+    "Languages": "TypeScript, JavaScript, Python, SQL",
+    "Frontend": "React.js, Next.js, ES6+, Redux, HTML5, CSS3, Tailwind CSS",
+    "Backend": "Node.js, Express.js, NestJS, REST APIs, Microservices",
+    "Databases": "PostgreSQL, MongoDB, Redis, Prisma, Query Optimization",
+    "Testing": "Jest, React Testing Library, Playwright, Automated Testing",
+    "Cloud & DevOps": "AWS, Docker, GitHub Actions, CI/CD, Grafana",
+    "AI Development": "Cursor, Claude, GitHub Copilot, Prompt Engineering, LLM API Integration",
+    "Engineering": "System Design, API Design, Architecture, Performance Optimization, Agile Development",
+    "Tools": "Git, GitHub, Postman, ESLint, Prettier"
   },
   "projects": [
     {
       "title": "Daccotta",
-      "technologies": "React, Next.js, Bun.js, TypeScript, Express.js, MongoDB, Firebase",
+      "technologies": "React, Next.js, TypeScript, Express.js, MongoDB, Firebase",
       "githubUrl": "https://github.com/daccotta-org/daccotta",
-      "description": "Developed an open-source platform for social networking based on movies. Holds 80+ stars, 25+ contributors. Currently has 250+ active users and is soon to launch v2.0 of the platform. Selected for Microsoft for Startup Program, accepted as a project in GSSOC-2024."
+      "description": "Built and shipped a full-stack movie platform with authentication, personalized feeds, SSR pages, and REST API integrations. Scaled the project to 80+ GitHub stars and 25+ contributors through open-source collaboration. Selected for Microsoft for Startups Program, accepted as a project in GSSOC-2024."
+    },
+    {
+      "title": "AI Chatbot Ingestion Pipeline",
+      "technologies": "NestJS, PostgreSQL, Redis, BullMQ, Docker",
+      "githubUrl": "https://github.com/sid0000007",
+      "description": "Built microservices for high-volume content ingestion and asynchronous event processing, with background processing via BullMQ and Redis for scalable workflows. Designed REST APIs, monitoring dashboards, and operational tooling, applying Docker, PostgreSQL, Redis, and CI/CD practices for reliable deployments."
     },
     {
       "title": "AWS EC2 Monitor",
       "technologies": "Next.js, TypeScript, AWS SDK, Express, AWS EC2 Webhooks",
       "githubUrl": "https://github.com/sid0000007/Meta-data-Scrapper",
       "description": "Developed a virtual machine web scraper that monitors Chrome script execution on AWS EC2 Microsoft Windows 10 instances using the SDK. Real-time status tracking, and scalable architecture managing 3+ concurrent Chrome scripts. Implemented Cold starts the aws EC2 instances from Next.js UI dashboard using AWS SDK webhooks to API, useful to hit multiple scripts, enhancing the user operations to ease."
+    }
+  ],
+  "notes": [
+    {
+      "title": "Docker Container vs Docker Volumes for Database",
+      "url": "https://dev.to/hamster_007/docker-container-vs-docker-volumes-for-database-3cj1",
+      "excerpt": "Why writing database data straight into a container is risky, and how volumes decouple storage from container lifecycle for safer persistence."
     },
     {
-      "title": "Mocbot - AI Chatbot",
-      "technologies": "AI, Machine Learning, Natural Language Processing",
-      "githubUrl": "https://github.com/Siddharthgupta007/mocbot",
-      "description": "A chatbot that helps users to solve queries based on the context and Coal data. Built with advanced AI capabilities to provide intelligent responses and contextual understanding."
-    },
-    {
-      "title": "KYC Progress Form",
-      "technologies": "TypeScript, Framer Motion, React",
-      "githubUrl": "https://kyc-lemon-xi.vercel.app/",
-      "description": "A KYC form for a financial firm from wallstreet build with typescript and framer. Features progressive form design with smooth animations and validation."
-    },
-    {
-      "title": "Admin Panel",
-      "technologies": "Next.js, Shadcn/UI, TypeScript",
-      "githubUrl": "https://ca-yc-front.vercel.app/",
-      "description": "A admin panel for a startup with pixel perfect UI. Build with Next.js and Shadcn in 4 hours. Features comprehensive dashboard functionality and modern UI components."
+      "title": "Optional Parameters: TypeScript Interface vs Zod Schema",
+      "url": "https://dev.to/hamster_007/understanding-optional-parameters-typescript-interface-vs-zod-schema-283k",
+      "excerpt": "How optional fields differ between a TypeScript interface (compile-time only) and a Zod schema (runtime validation), and when to reach for each."
     }
   ],
   "education": {

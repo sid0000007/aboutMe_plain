@@ -1,24 +1,10 @@
-import { User, Twitter, Github, Mail, Phone } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import Link from "next/link";
 import data from "../data/data.json";
 import Navigation from "../components/navigation";
-import MainHeader from "../components/main-header";
 
 export default function NotesPage() {
-  const { personal, navigation } = data;
-
-  // Icon mapping
-  const getIcon = (iconName: string) => {
-    const iconMap = {
-      user: User,
-      twitter: Twitter,
-      github: Github,
-      mail: Mail,
-      phone: Phone,
-    };
-    const IconComponent = iconMap[iconName as keyof typeof iconMap];
-    return IconComponent ? <IconComponent size={14} /> : null;
-  };
+  const { notes } = data;
 
   return (
     <div className="max-w-2xl mx-auto px-8 py-8">
@@ -32,10 +18,28 @@ export default function NotesPage() {
             <h2 className="text-xs uppercase tracking-widest text-gray-500 mb-2">
               Notes
             </h2>
-            <p className="text-xs text-gray-600 leading-relaxed">
-              Coming soon... This is where I'll share my thoughts on technology,
-              development, and other interesting topics.
-            </p>
+            {notes.map((note, index) => (
+              <div
+                key={index}
+                className={index < notes.length - 1 ? "mb-4" : ""}
+              >
+                <div className="flex justify-between items-baseline">
+                  <span className="font-medium text-sm text-gray-900">
+                    {note.title}
+                  </span>
+                  <Link
+                    href={note.url}
+                    target="_blank"
+                    className="text-gray-500 hover:underline text-sm"
+                  >
+                    <ExternalLink size={14} />
+                  </Link>
+                </div>
+                <p className="text-xs text-gray-600 leading-relaxed">
+                  {note.excerpt}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </div>

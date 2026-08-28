@@ -15,31 +15,40 @@ export default function Component() {
         {/* Bio Content */}
         <div className="space-y-6 text-gray-800 leading-relaxed text-xs">
           <p>
-            I'm a full-stack developer passionate about building scalable
-            solutions and innovative user experiences. I got my start when I was
-            16 making websites for everyone I possibly could. I spent my
-            childhood learning and building, from playing with code to becoming
-            a professional developer.
+            It&apos;s Siddharth. I currently work with{" "}
+            <Link
+              href="https://timesofindia.indiatimes.com/"
+              className="text-pink-400 hover:underline"
+            >
+              The Times of India
+            </Link>{" "}
+            as a full-stack engineer, where I handle their data pipelines and
+            AI automations across the editorial workflow. Prior to that, I
+            worked with a 3PL SaaS product called{" "}
+            <Link
+              href="https://cybership.io/"
+              className="text-blue-400 hover:underline"
+            >
+              Cybership.io
+            </Link>
+            , where I handled product engineering for core end-to-end
+            warehouse logistics workflows and on-call engineering. I&apos;ve
+            also worked part-time with an AI automation lab based out of
+            Germany, where I consulted and built solutions for Esports FIFA
+            2025 and 2026.
           </p>
 
           <p>
-            Currently working as a Fullstack Engineer at{" "}
-            <Link
-              href="https://cybership.io/"
-              className="text-pink-400 hover:underline"
-            >
-              Cybership
-            </Link>
-            , where I build role-based permission systems and automated release
-            pipelines. I'm also passionate about open-source development and
-            have contributed to projects like{" "}
+            I&apos;m also passionate about open-source development and have
+            contributed to projects like{" "}
             <Link
               href="https://daccotta.com/"
               className="text-yellow-500 hover:underline"
             >
               Daccotta
             </Link>
-            .
+            , where I also handle remote collaboration with a community of
+            25+ contributors.
           </p>
 
           <p>
